@@ -78,3 +78,4 @@ run_time,bar_time,symbol,position,action,reason,close,equity
 2026-12-10T03:46:11+00:00,2026-12-10T02:00:00+00:00,BTC/USD,flat,hold,No breakout,48912.53,99167.55
 2026-12-10T18:58:40+00:00,2026-12-10T18:30:00+00:00,SPY,flat,hold,"z = -1.91, inside +/-2.0",705.85,99167.55
 2026-12-10T18:58:40+00:00,2026-12-10T17:00:00+00:00,BTC/USD,flat,hold,No breakout,47471.555,99167.55
+2026-12-11T09:37:51+00:00,2026-12-11T08:00:00+00:00,BTC/USD,flat,hold,No breakout,46478.89,99167.55
