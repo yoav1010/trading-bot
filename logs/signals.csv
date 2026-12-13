@@ -82,3 +82,4 @@ run_time,bar_time,symbol,position,action,reason,close,equity
 2026-12-12T02:52:58+00:00,2026-12-12T01:00:00+00:00,BTC/USD,flat,hold,Broke the high but volume was only 0.3x (need 1.5x),47440.0265,99167.55
 2026-12-12T17:46:48+00:00,2026-12-12T16:00:00+00:00,BTC/USD,flat,hold,No breakout,47966.95,99167.55
 2026-12-13T07:06:22+00:00,2026-12-13T06:00:00+00:00,BTC/USD,flat,hold,No breakout,48336.407,99167.55
+2026-12-13T22:51:28+00:00,2026-12-13T21:00:00+00:00,BTC/USD,flat,hold,No breakout,47868.56,99167.55
