@@ -96,3 +96,4 @@ run_time,bar_time,symbol,position,action,reason,close,equity
 2026-12-17T19:59:37+00:00,2026-12-17T19:30:00+00:00,SPY,short,exit,Stop hit at 716.75,717.35,98921.91
 2026-12-17T19:59:37+00:00,2026-12-17T18:00:00+00:00,BTC/USD,flat,hold,No breakout,46153.925,98923.95
 2026-12-17T23:28:58+00:00,2026-12-17T22:00:00+00:00,BTC/USD,flat,hold,No breakout,45670.75,98923.34
+2026-12-18T02:37:58+00:00,2026-12-18T01:00:00+00:00,BTC/USD,flat,hold,No breakout,45169.73,98923.34
