@@ -122,3 +122,4 @@ run_time,bar_time,symbol,position,action,reason,close,equity
 2026-12-22T08:00:07+00:00,2026-12-22T07:00:00+00:00,BTC/USD,flat,hold,No breakout,44905.85,98514.83
 2026-12-22T15:43:29+00:00,2026-12-22T15:15:00+00:00,SPY,flat,hold,"z = -0.48, inside +/-2.0",728.595,98514.83
 2026-12-22T15:43:29+00:00,2026-12-22T14:00:00+00:00,BTC/USD,flat,hold,No breakout,45435.02,98514.83
+2026-12-22T21:03:32+00:00,2026-12-22T20:00:00+00:00,BTC/USD,flat,enter_long,Close 47003.96 broke the 20-bar high 45858.01 on 2.2x average volume,47003.9595,98514.83
