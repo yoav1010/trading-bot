@@ -130,3 +130,4 @@ run_time,bar_time,symbol,position,action,reason,close,equity
 2026-12-23T20:43:58+00:00,2026-12-23T20:15:00+00:00,SPY,flat,hold,"z = 1.47, inside +/-2.0",733.12,98579.83
 2026-12-23T20:43:58+00:00,2026-12-23T19:00:00+00:00,BTC/USD,long,hold,Trend intact,47035.055,98579.83
 2026-12-24T00:54:25+00:00,2026-12-23T23:00:00+00:00,BTC/USD,long,hold,Trend intact,47006.8575,98402.57
+2026-12-24T07:05:02+00:00,2026-12-24T06:00:00+00:00,BTC/USD,long,hold,Trend intact,47567.94,98742.02
