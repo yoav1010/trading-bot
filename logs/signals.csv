@@ -131,3 +131,5 @@ run_time,bar_time,symbol,position,action,reason,close,equity
 2026-12-23T20:43:58+00:00,2026-12-23T19:00:00+00:00,BTC/USD,long,hold,Trend intact,47035.055,98579.83
 2026-12-24T00:54:25+00:00,2026-12-23T23:00:00+00:00,BTC/USD,long,hold,Trend intact,47006.8575,98402.57
 2026-12-24T07:05:02+00:00,2026-12-24T06:00:00+00:00,BTC/USD,long,hold,Trend intact,47567.94,98742.02
+2026-12-24T14:51:25+00:00,2026-12-24T14:30:00+00:00,SPY,flat,enter_short,Close 738.61 is 3.21 std devs above the 40-bar mean 730.39,738.61,99418.19
+2026-12-24T14:51:25+00:00,2026-12-24T13:00:00+00:00,BTC/USD,long,hold,Trend intact,48533.928,99418.19
