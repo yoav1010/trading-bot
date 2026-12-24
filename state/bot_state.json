@@ -2,7 +2,7 @@
   "breaker_tripped": false,
   "markets": {
     "BTC/USD": {
-      "last_bar": "2026-12-24T13:00:00+00:00",
+      "last_bar": "2026-12-24T19:00:00+00:00",
       "stop": 47801.46853065281
     },
     "SPY": {
