@@ -2,12 +2,12 @@
   "breaker_tripped": false,
   "markets": {
     "BTC/USD": {
-      "last_bar": "2026-12-29T10:00:00+00:00",
+      "last_bar": "2026-12-29T18:00:00+00:00",
       "stop": null
     },
     "SPY": {
-      "last_bar": "2026-12-28T20:30:00+00:00",
-      "stop": 740.7180154281189
+      "last_bar": "2026-12-29T18:45:00+00:00",
+      "stop": null
     }
   },
   "peak_equity": 100654.82
