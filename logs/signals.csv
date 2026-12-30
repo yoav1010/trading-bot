@@ -157,3 +157,4 @@ run_time,bar_time,symbol,position,action,reason,close,equity
 2026-12-29T19:01:52+00:00,2026-12-29T18:45:00+00:00,SPY,short,exit,Close 735.18 reverted to the mean 737.18,735.18,99493.67
 2026-12-29T19:01:52+00:00,2026-12-29T18:00:00+00:00,BTC/USD,flat,hold,No breakout,47910.98,99493.67
 2026-12-30T00:22:49+00:00,2026-12-29T23:00:00+00:00,BTC/USD,flat,hold,No breakout,48028.665,99493.67
+2026-12-30T06:59:40+00:00,2026-12-30T05:00:00+00:00,BTC/USD,flat,hold,No breakout,48631.295,99493.67
