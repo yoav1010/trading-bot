@@ -165,3 +165,4 @@ run_time,bar_time,symbol,position,action,reason,close,equity
 2026-12-31T08:37:27+00:00,2026-12-31T07:00:00+00:00,BTC/USD,flat,hold,No breakout,51207.25,99493.66
 2026-12-31T16:47:46+00:00,2026-12-31T16:30:00+00:00,SPY,flat,enter_long,Close 721.19 is 2.08 std devs below the 40-bar mean 729.36,721.19,99493.66
 2026-12-31T16:47:46+00:00,2026-12-31T15:00:00+00:00,BTC/USD,flat,hold,No breakout,49586.4205,99493.66
+2026-12-31T22:29:14+00:00,2026-12-31T21:00:00+00:00,BTC/USD,flat,hold,No breakout,49358.88,99523.51
