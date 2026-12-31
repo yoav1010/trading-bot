@@ -161,3 +161,4 @@ run_time,bar_time,symbol,position,action,reason,close,equity
 2026-12-30T14:57:13+00:00,2026-12-30T14:30:00+00:00,SPY,flat,hold,"z = -0.15, inside +/-2.0",736.7,99493.66
 2026-12-30T14:57:13+00:00,2026-12-30T13:00:00+00:00,BTC/USD,flat,hold,No breakout,48755.972,99493.66
 2026-12-30T21:04:58+00:00,2026-12-30T20:00:00+00:00,BTC/USD,flat,hold,No breakout,48226.2815,99493.66
+2026-12-31T01:43:47+00:00,2026-12-31T00:00:00+00:00,BTC/USD,flat,hold,Broke the high but volume was only 0.7x (need 1.5x),50989.245,99493.66
