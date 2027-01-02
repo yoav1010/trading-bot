@@ -2,7 +2,7 @@
   "breaker_tripped": false,
   "markets": {
     "BTC/USD": {
-      "last_bar": "2027-01-01T23:00:00+00:00",
+      "last_bar": "2027-01-02T05:00:00+00:00",
       "stop": null
     },
     "SPY": {
